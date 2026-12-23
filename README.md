@@ -24,4 +24,4 @@ This is a public rebuild made from scratch for my portfolio. The design system, 
 - **No guessing.** Values the site doesn't define fall back to clear rules and are listed as inferred.
 - **Checked by code.** Before delivering, the skill verifies the JSON has exactly the 121 keys, in order, with matching code syntax.
 
-Made by [Augusto Caraballo](https://github.com/augustocaraballo).
+Made by [Augusto Caraballo](https://github.com/augustocaraballo). MIT License: use it, change it and share it.
