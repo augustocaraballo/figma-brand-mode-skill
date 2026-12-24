@@ -11,6 +11,36 @@ This is a public rebuild made from scratch for my portfolio. The design system, 
 - `modo-de-marca-figma/SKILL.md`: the skill. Its instructions are in Spanish, the language of the team it was written for.
 - `examples/styles-banco-norte.tokens.json`: an example output for Banco Norte, a fictional bank.
 
+## What the output looks like
+
+Each of the 121 variables comes out like this. This is `palette/primary/main` for Banco Norte:
+
+```json
+{
+  "$type": "color",
+  "$value": {
+    "colorSpace": "srgb",
+    "components": [
+      0.0,
+      0.5255,
+      0.4078
+    ],
+    "alpha": 1,
+    "hex": "#008668"
+  },
+  "$extensions": {
+    "com.figma.scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "TEXT_FILL"
+    ],
+    "com.figma.codeSyntax": {
+      "WEB": "var(--palette-primary-main)"
+    }
+  }
+}
+```
+
 ## How to use it
 
 1. Add the `modo-de-marca-figma` folder as a skill in Claude.
